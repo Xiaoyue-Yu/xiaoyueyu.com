@@ -259,21 +259,16 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .work-card-heading .project-tags { margin: 0; gap: .35rem; }
 .work-card-heading .project-tags li { background: #fff; color: #566375; border: 1px solid var(--separator); border-radius: 4px; padding: .15rem .45rem; font-size: .75rem; }
 .work-card > p { margin: .4rem 0 0; color: var(--muted); font-size: .9375rem; line-height: 1.6; }
-.cover-description { position: absolute; top: 7%; left: 7%; z-index: 3; max-width: 60%; font-size: .8125rem; line-height: 1.5; }
 .cover-pantherways { color: #163761; background: #e9f1fd; }
-.planning-visual { position: absolute; inset: 29% 10% 8%; }
-.planning-sheet { position: absolute; width: 58%; padding: 8%; border: 1px solid #d1deee; border-radius: 9px; background: #fff; box-shadow: 0 8px 22px #23446710; font-size: clamp(.5rem, .9vw, .875rem); line-height: 1.3; }
+.planning-visual { position: absolute; inset: 18% 10% 8%; }
+.planning-sheet { position: absolute; width: 58%; aspect-ratio: .88; padding: 8%; border: 1px solid #d1deee; border-radius: 9px; background: #fff; box-shadow: 0 8px 22px #23446710; font-size: clamp(.5rem, .9vw, .875rem); line-height: 1.3; }
 .plan-sheet { left: 0; top: 0; transform: rotate(-6deg); }
 .brief-sheet { right: 0; top: 12%; transform: rotate(5deg); background: #f9fbff; }
-.sheet-label { display: block; font-size: .75em; color: #526984; margin-bottom: .7em; }
-.sheet-title { display: block; font-size: 1.6em; font-weight: 600; letter-spacing: -.04em; }
 .sheet-lines { display: grid; gap: .5em; margin: 1em 0; }
 .sheet-lines i { display: block; width: 100%; height: 3px; background: #e0e8f4; border-radius: 5px; }
 .sheet-lines i:last-child { width: 70%; }
-.sheet-chip { display: inline-block; color: #315a8d; background: #edf3fc; border-radius: 3px; padding: .35em .5em; font-size: .65em; }
-.cover-caption { position: absolute; right: 5%; top: 7%; color: #506783; font-size: .625rem; }
 .cover-annotator { color: #43325d; background: #f0edf7; }
-.annotation-visual { position: absolute; inset: 27% 11% -22%; }
+.annotation-visual { position: absolute; inset: 12% 11% -22%; }
 .mini-browser { position: absolute; top: 0; width: 55%; border: 1px solid #d6d0df; border-radius: 7px; overflow: hidden; box-shadow: 0 8px 24px #30204014; background: #fff; }
 .mini-browser-bar { display: flex; gap: 3px; height: 14px; align-items: center; padding: 0 6px; background: #faf9fc; border-bottom: 1px solid #e7e3ed; }
 .mini-browser-bar i { width: 3px; height: 3px; border-radius: 50%; background: #b8b0c1; }
@@ -281,15 +276,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .codebook-preview { left: 0; transform: rotate(-5deg); }
 .model-preview { right: 0; top: 12%; transform: rotate(5deg); }
 .cover-heritage { color: #35523e; background: #eef2e9; }
-.heritage-branch { position: absolute; width: 83%; height: 76%; left: 9%; bottom: -5%; }
-.heritage-label { position: absolute; padding: .6rem .85rem; background: #ffffffeb; border: 1px solid #d7e0d0; border-radius: 6px; box-shadow: 0 5px 18px #35523e0b; font-size: clamp(.625rem, 1vw, .9rem); }
-.label-kichwa { left: 9%; top: 50%; transform: rotate(-5deg); }
-.label-quechua { right: 7%; top: 66%; transform: rotate(4deg); }
-.heritage-platform { position: absolute; bottom: 5%; left: 7%; font-size: clamp(.6rem, .8vw, .75rem); color: #48634a; }
+.heritage-branch { position: absolute; width: 83%; height: 90%; left: 9%; bottom: 0; }
 .cover-archive { background: #1f2527; }
 .archive-cover-image { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 250ms ease; }
 .work-card:hover .archive-cover-image { transform: scale(1.025); }
-.archive-cover-label { position: absolute; inset: auto 0 0; padding: 20% 7% 6%; color: #fff; background: linear-gradient(transparent, #111b1ee8); font-size: .8125rem; line-height: 1.5; }
 .home-research { margin-top: 3.5rem; }
 .research-link-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 .research-home-link { display: flex; align-items: flex-start; gap: .75rem; padding: 1rem 0; border-radius: 5px; }
@@ -307,8 +297,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   .intro-portrait { top: 1.25rem; }
   .work-grid { grid-template-columns: 1fr; gap: 2rem; }
   .planning-sheet { font-size: .625rem; padding: 6%; }
-  .heritage-label { font-size: .8125rem; }
   .work-card h3 { font-size: 1.125rem; }
   .research-link-grid { grid-template-columns: 1fr; gap: 0; }
   .home-research { margin-top: 2.5rem; }
 }
+
+.sheet-emblem { width: 1.8rem; max-width: 30%; aspect-ratio: 1; border: 2px solid #b4c8e5; border-radius: 7px; margin-bottom: 1.2em; }
+.brief-sheet .sheet-emblem { border-radius: 50%; background: #e7effa; }

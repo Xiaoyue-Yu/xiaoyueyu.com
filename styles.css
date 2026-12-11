@@ -259,8 +259,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .work-card-heading .project-tags { margin: 0; gap: .35rem; }
 .work-card-heading .project-tags li { background: #fff; color: #566375; border: 1px solid var(--separator); border-radius: 4px; padding: .15rem .45rem; font-size: .75rem; }
 .work-card > p { margin: .4rem 0 0; color: var(--muted); font-size: .9375rem; line-height: 1.6; }
-.cover-wordmark { position: absolute; top: 7%; left: 7%; z-index: 3; font-size: clamp(1rem, 1.5vw, 1.5rem); font-weight: 650; letter-spacing: -.03em; line-height: 1.2; }
-.cover-wordmark > span { display: block; margin-top: .4rem; font-size: .53em; font-weight: 450; letter-spacing: 0; }
+.cover-description { position: absolute; top: 7%; left: 7%; z-index: 3; max-width: 60%; font-size: .8125rem; line-height: 1.5; }
 .cover-pantherways { color: #163761; background: #e9f1fd; }
 .planning-visual { position: absolute; inset: 29% 10% 8%; }
 .planning-sheet { position: absolute; width: 58%; padding: 8%; border: 1px solid #d1deee; border-radius: 9px; background: #fff; box-shadow: 0 8px 22px #23446710; font-size: clamp(.5rem, .9vw, .875rem); line-height: 1.3; }
@@ -290,8 +289,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .cover-archive { background: #1f2527; }
 .archive-cover-image { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 250ms ease; }
 .work-card:hover .archive-cover-image { transform: scale(1.025); }
-.archive-cover-label { position: absolute; inset: auto 0 0; padding: 20% 7% 6%; color: #fff; background: linear-gradient(transparent, #111b1ee8); font-size: clamp(1rem, 1.4vw, 1.4rem); font-weight: 600; letter-spacing: -.02em; }
-.archive-cover-label > span { display: block; font-size: .55em; margin-top: .3rem; font-weight: 400; letter-spacing: 0; }
+.archive-cover-label { position: absolute; inset: auto 0 0; padding: 20% 7% 6%; color: #fff; background: linear-gradient(transparent, #111b1ee8); font-size: .8125rem; line-height: 1.5; }
 .home-research { margin-top: 3.5rem; }
 .research-link-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 .research-home-link { display: flex; align-items: flex-start; gap: .75rem; padding: 1rem 0; border-radius: 5px; }
@@ -301,7 +299,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .research-home-link:hover h3 { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
 @media (max-width: 1150px) and (min-width: 901px) {
   .work-grid { gap: 2rem 1.25rem; }
-  .cover-wordmark { font-size: 1rem; }
   .planning-sheet { font-size: .625rem; }
   .research-link-grid { grid-template-columns: 1fr; gap: .25rem; }
 }
@@ -309,7 +306,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   .overview-intro { padding-top: 1.25rem; }
   .intro-portrait { top: 1.25rem; }
   .work-grid { grid-template-columns: 1fr; gap: 2rem; }
-  .cover-wordmark { font-size: 1.35rem; }
   .planning-sheet { font-size: .625rem; padding: 6%; }
   .heritage-label { font-size: .8125rem; }
   .work-card h3 { font-size: 1.125rem; }

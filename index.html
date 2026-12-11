@@ -3,12 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Xiaoyue Yu</title>
+    <title>Xiaoyue “Helen” Yu | Human–AI Interaction &amp; Learning</title>
+    <meta name="description" content="Xiaoyue (Helen) Yu designs and studies human–AI interactions for learning and decision-making. Explore academic advising, research tools, and language-learning projects.">
+    <meta name="theme-color" content="#f7f9fc">
+    <meta property="og:title" content="Xiaoyue (Helen) Yu | Human–AI Interaction &amp; Learning">
+    <meta property="og:description" content="Research, interface design, and working systems for learning and informed decisions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://xiaoyueyu.com/">
+    <meta property="og:image" content="https://xiaoyueyu.com/assets/images/photo_me.jpg">
+    <link rel="canonical" href="https://xiaoyueyu.com/">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <link rel="apple-touch-icon" href="assets/images/favicon.png">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <svg class="icon-defs" aria-hidden="true" focusable="false">
       <symbol id="icon-folder" viewBox="0 0 50 50">
         <path d="M 5 4 C 3.3550302 4 2 5.3550302 2 7 L 2 16 L 2 18 L 2 43 C 2 44.64497 3.3550302 46 5 46 L 45 46 C 46.64497 46 48 44.64497 48 43 L 48 19 L 48 16 L 48 11 C 48 9.3550302 46.64497 8 45 8 L 18 8 C 18.08657 8 17.96899 8.000364 17.724609 7.71875 C 17.480227 7.437136 17.179419 6.9699412 16.865234 6.46875 C 16.55105 5.9675588 16.221777 5.4327899 15.806641 4.9628906 C 15.391504 4.4929914 14.818754 4 14 4 L 5 4 z M 5 6 L 14 6 C 13.93925 6 14.06114 6.00701 14.308594 6.2871094 C 14.556051 6.5672101 14.857231 7.0324412 15.169922 7.53125 C 15.482613 8.0300588 15.806429 8.562864 16.212891 9.03125 C 16.619352 9.499636 17.178927 10 18 10 L 45 10 C 45.56503 10 46 10.43497 46 11 L 46 13.1875 C 45.685108 13.07394 45.351843 13 45 13 L 5 13 C 4.6481575 13 4.3148915 13.07394 4 13.1875 L 4 7 C 4 6.4349698 4.4349698 6 5 6 z M 5 15 L 45 15 C 45.56503 15 46 15.43497 46 16 L 46 19 L 46 43 C 46 43.56503 45.56503 44 45 44 L 5 44 C 4.4349698 44 4 43.56503 4 43 L 4 18 L 4 16 C 4 15.43497 4.4349698 15 5 15 z"></path>
@@ -42,7 +51,8 @@
         Xiaoyue &quot;Helen&quot; Yu
       </div>
 
-      <nav class="nav-list">
+      <p class="sidebar-subtitle">Human–AI interaction<br>Learning &amp; decision-making</p>
+      <nav class="nav-list" aria-label="Main navigation">
         <a class="nav-item active" href="#overview" data-view-link="overview">
           <svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg>
           <span>Overview</span>
@@ -51,7 +61,7 @@
         <span class="nav-heading">Portfolio</span>
         <a class="nav-item" href="#pantherways" data-view-link="pantherways">
           <span class="nav-file-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/pitt-logo.png" alt=""></span>
-          <span>Pantherways</span>
+          <span>PantherWays</span>
         </a>
         <a class="nav-item" href="#llm-annotator" data-view-link="llm-annotator">
           <span class="nav-file-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/computer.svg" alt=""></span>
@@ -75,6 +85,10 @@
         </a>
 
         <span class="nav-heading">Research</span>
+        <a class="nav-item" href="#decimal-point" data-view-link="decimal-point">
+          <svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg>
+          <span>Decimal Point</span>
+        </a>
         <a class="nav-item" href="#publications" data-view-link="publications">
           <svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg>
           <span>Publications</span>
@@ -84,8 +98,12 @@
           <span>Research Experiences</span>
         </a>
 
+        <a class="nav-item" href="#information" data-view-link="information">
+          <svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg>
+          <span>About &amp; CV</span>
+        </a>
         <span class="nav-heading">Links</span>
-        <a class="nav-item external" href="mailto:xiaoyueyu2025@gmail.com" data-copy-email="xiaoyueyu2025@gmail.com" title="Click to copy email">
+        <a class="nav-item external" href="mailto:xiaoyueyu2025@gmail.com">
           <svg class="brand-icon" aria-hidden="true"><use href="#icon-email"></use></svg>
           <span data-copy-label>Email</span>
         </a>
@@ -112,31 +130,43 @@
       <a class="mobile-title" href="#overview" data-view-link="overview">
         <span>Xiaoyue &quot;Helen&quot; Yu</span>
       </a>
-      <a class="mobile-info-link" href="#information" data-view-link="information">Information</a>
+      <button class="mobile-menu-toggle" type="button" data-menu-toggle aria-controls="mobile-menu" aria-expanded="false">Menu</button>
     </header>
 
-    <main class="site-shell">
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+      <a href="#overview" data-view-link="overview">Overview</a>
+      <a href="#pantherways" data-view-link="pantherways">PantherWays</a>
+      <a href="#llm-annotator" data-view-link="llm-annotator">LLM Annotator</a>
+      <a href="#heritage-roots" data-view-link="heritage-roots">Heritage Roots</a>
+      <a href="#decimal-point" data-view-link="decimal-point">Decimal Point</a>
+      <a href="#the-playable-archive" data-view-link="the-playable-archive">The Playable Archive</a>
+      <a href="#hackathons" data-view-link="hackathons">Hackathons</a>
+      <a href="#game-jam" data-view-link="game-jam">Game Jams</a>
+      <a href="#publications" data-view-link="publications">Publications</a>
+      <a href="#laboratories" data-view-link="laboratories">Research Experiences</a>
+      <a href="#information" data-view-link="information">About &amp; CV</a>
+    </nav>
+    <main class="site-shell" id="main-content" tabindex="-1">
       <section class="page-window active" id="overview" data-view="overview" aria-labelledby="overview-title">
         <div class="page-content">
-          <h1 id="overview-title" class="sr-only">Overview</h1>
+          <div class="workspace-label"><svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg> Helen’s workspace <span>Portfolio / 2026</span></div>
+          <header class="overview-intro">
+            <div>
+              <p class="eyebrow">Research · Design · Development</p>
+              <h1 id="overview-title">Xiaoyue “Helen” Yu <span lang="zh">禹晓月</span></h1>
+              <p class="overview-lead">Designing AI interactions that people can understand, question, and shape.</p>
+              <p class="overview-bio">I study Information Science at Pitt and Industrial Engineering at Sichuan University, with both degrees expected in May 2027. My work connects human–AI interaction, learning, and informed decision-making.</p>
+              <div class="intro-links"><a class="button-link primary" href="#pantherways" data-view-link="pantherways">Explore my work</a><a class="button-link" href="assets/documents/Xiaoyue_Helen_Yu_CV.pdf" target="_blank" rel="noreferrer">Read my CV <span class="file-type">PDF</span></a><button class="text-button" type="button" data-open-overlay="about">A little about me</button></div>
+            </div>
+            <img class="intro-portrait" src="assets/images/photo_me.jpg" alt="Xiaoyue Yu" width="144" height="176">
+          </header>
 
-          <div class="icon-grid compact">
-            <button class="desktop-file" type="button" data-open-overlay="about">
-              <img class="asset-icon" src="assets/icons/about.png" alt="" aria-hidden="true">
-              <span>About Me.rtf</span>
-            </button>
-            <a class="desktop-file" href="assets/documents/Xiaoyue_Helen_Yu_CV.pdf" target="_blank" rel="noreferrer">
-              <img class="asset-icon" src="assets/icons/pdf.png" alt="" aria-hidden="true">
-              <span>CV.pdf </span>
-            </a>
-          </div>
-
-          <hr>
+          <div class="section-heading"><h2>Selected work</h2><p>Open a folder to explore the project.</p></div>
 
           <div class="icon-grid">
             <a class="desktop-file project-file" href="#pantherways" data-view-link="pantherways">
               <span class="asset-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/pitt-logo.png" alt=""></span>
-              <span class="file-name">Pantherways</span>
+              <span class="file-name">PantherWays</span><span class="file-summary">AI academic planning, with students in control.</span>
               <ul class="project-tags" aria-label="Project topics">
                 <li data-tag="hci">HCI</li>
                 <li data-tag="llm">LLM</li>
@@ -144,7 +174,7 @@
             </a>
             <a class="desktop-file project-file" href="#llm-annotator" data-view-link="llm-annotator">
               <span class="asset-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/computer.svg" alt=""></span>
-              <span class="file-name">LLM Annotator</span>
+              <span class="file-name">LLM Annotator</span><span class="file-summary">Inspectable prompts and recoverable annotation runs.</span>
               <ul class="project-tags" aria-label="Project topics">
                 <li data-tag="llm">LLM</li>
                 <li data-tag="nlp">NLP</li>
@@ -152,7 +182,7 @@
             </a>
             <a class="desktop-file project-file" href="#heritage-roots" data-view-link="heritage-roots">
               <span class="asset-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/heritage-tree.svg" alt=""></span>
-              <span class="file-name">Heritage Roots</span>
+              <span class="file-name">Heritage Roots</span><span class="file-summary">Language learning shaped with cultural expertise.</span>
               <ul class="project-tags" aria-label="Project topics">
                 <li data-tag="web-app">Web App</li>
                 <li data-tag="hci">HCI</li>
@@ -160,7 +190,7 @@
             </a>
             <a class="desktop-file project-file" href="#the-playable-archive" data-view-link="the-playable-archive">
               <span class="asset-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/meta-quest-headset.svg" alt=""></span>
-              <span class="file-name">The Playable Archive</span>
+              <span class="file-name">The Playable Archive</span><span class="file-summary">Interviewing people about a photographic VR archive.</span>
               <ul class="project-tags" aria-label="Project topics">
                 <li data-tag="hci">HCI</li>
                 <li data-tag="vr">VR</li>
@@ -168,14 +198,14 @@
             </a>
             <a class="desktop-file project-file" href="#hackathons" data-view-link="hackathons">
               <img class="asset-icon" src="assets/icons/pictures.png" alt="" aria-hidden="true">
-              <span class="file-name">Hackathons</span>
+              <span class="file-name">Hackathons</span><span class="file-summary">From emotional storytelling to gesture-based music.</span>
               <ul class="project-tags" aria-label="Project topics">
                 <li data-tag="hackathon">Hackathon</li>
               </ul>
             </a>
             <a class="desktop-file project-file" href="#game-jam" data-view-link="game-jam">
               <img class="asset-icon" src="assets/icons/pictures.png" alt="" aria-hidden="true">
-              <span class="file-name">Game Jams</span>
+              <span class="file-name">Game Jams</span><span class="file-summary">Playable stories, interaction design, and Unity prototypes.</span>
               <ul class="project-tags" aria-label="Project topics">
                 <li data-tag="game-dev">Game Dev</li>
               </ul>
@@ -184,14 +214,19 @@
 
           <hr>
 
+          <div class="section-heading"><h2>Research &amp; writing</h2><p>Methods, collaborations, and manuscripts.</p></div>
           <div class="icon-grid tight">
+            <a class="desktop-file project-file" href="#decimal-point" data-view-link="decimal-point">
+              <img class="asset-icon" src="assets/icons/public.png" alt="" aria-hidden="true">
+              <span class="file-name">Decimal Point</span><span class="file-summary">Learning analytics and AI-supported reflection.</span>
+            </a>
             <a class="desktop-file" href="#publications" data-view-link="publications">
               <img class="asset-icon" src="assets/icons/public.png" alt="" aria-hidden="true">
-              <span>Publications</span>
+              <span>Publications</span><span class="file-summary">Published work and work in progress.</span>
             </a>
             <a class="desktop-file" href="#laboratories" data-view-link="laboratories">
               <img class="asset-icon" src="assets/icons/public.png" alt="" aria-hidden="true">
-              <span>Research Experiences</span>
+              <span>Research Experiences</span><span class="file-summary">Pitt, CMU, Tsinghua, and Sichuan.</span>
             </a>
           </div>
         </div>
@@ -199,18 +234,27 @@
 
       <section class="page-window" id="information" data-view="information" aria-labelledby="information-title">
         <div class="page-content information-page">
-          <h1 id="information-title" class="sr-only">Information</h1>
+<p class="eyebrow">The person behind the projects</p><h1 id="information-title" class="page-title">About &amp; CV</h1>
           <p class="info-copy">I&rsquo;m Xiaoyue "Helen" Yu 禹晓月.</p>
           <p class="info-copy">
             I&rsquo;m a senior undergraduate student at the University of Pittsburgh, majoring in Information Science.<br>
-            I also have a dual degree in Industrial Engineering from Sichuan University, China.
+            I am also pursuing a B.S. in Industrial Engineering at Sichuan University, China. Both degrees are expected in May 2027.
           </p>
-          <p class="info-copy">I care about design, Human-AI Collaboration, and Education.</p>
+          <p class="info-copy">I care about how people interpret AI recommendations, retain control over decisions, and learn with technology.</p>
 
           <hr>
 
+          <div class="about-details">
+            <section><h2>Education</h2><p><strong>University of Pittsburgh</strong><br>B.S. Information Science · Expected May 2027<br>GPA 4.00 / 4.00</p><p><strong>Sichuan University</strong><br>B.S. Industrial Engineering · Expected May 2027<br>GPA 3.83 / 4.00</p></section>
+            <section><h2>How I work</h2><p>Semi-structured interviews, thematic analysis, user-study design, AI-system evaluation, and frontend development.</p><p>Python, JavaScript / TypeScript, React, Flask, Unity / C#, SQL, and Git.</p></section>
+            <section><h2>Beyond the lab</h2><p>Undergraduate Teaching Assistant for IE 1081: Operations Research at Pitt, January–May 2026.</p><p>Java software engineering internship at Hunan Creator Information Technologies, March–May 2026. Work included user management and role-based access control.</p></section>
+            <section><h2>Selected recognition</h2><p>2026 Jennifer &amp; Eric Spiegel Technology and Communications Award; 2026 NOUR Fellowship; Pitt Dean’s List, Fall 2025.</p><p>Second place, She Innovates 2026; first in Narrative Design, Games 4 Social Impact 2025.</p></section>
+          </div>
+          <div class="intro-links"><a class="button-link primary" href="assets/documents/Xiaoyue_Helen_Yu_CV.pdf" target="_blank" rel="noreferrer">Open current CV <span class="file-type">PDF</span></a></div>
+          <h2 class="contact-heading">Let’s connect</h2>
+          <p><a class="project-link" href="mailto:xiaoyueyu2025@gmail.com">xiaoyueyu2025@gmail.com</a> <button class="copy-button" type="button" data-copy-email="xiaoyueyu2025@gmail.com"><span data-copy-label>Copy email</span></button></p>
           <nav class="info-links" aria-label="Information links">
-            <a class="info-link" href="mailto:xiaoyueyu2025@gmail.com" data-copy-email="xiaoyueyu2025@gmail.com" title="Click to copy email">
+            <a class="info-link" href="mailto:xiaoyueyu2025@gmail.com">
               <svg class="brand-icon" aria-hidden="true"><use href="#icon-email"></use></svg>
               <span data-copy-label>Email</span>
             </a>
@@ -244,86 +288,64 @@
       </section>
 
       <section class="page-window" id="pantherways" data-view="pantherways" aria-labelledby="pantherways-title">
-        <div class="page-content detail-window">
-          <header class="detail-header archive-header">
-            <div>
-              <h2 id="pantherways-title">PantherWays</h2>
-              <p class="detail-date">In development</p>
-              <ul class="project-tags" aria-label="Project topics">
-                <li data-tag="hci">HCI</li>
-                <li data-tag="llm">LLM</li>
-                <li data-tag="rag">RAG</li>
-                <li data-tag="education">Education</li>
-              </ul>
-            </div>
-            <div>
-              <p>
-                PantherWays is a retrieval-augmented conversational AI tool for University of Pittsburgh undergraduates. It elicits a student's goals, retrieves real Pitt data via RAG to ground its recommendations, and produces two consent-gated outputs: a student summary and an advisor brief delivered through a meeting-request flow.
-              </p>
-              <p>
-                My work includes interviewing and coordinating with academic advisors, psychology experts, English department faculty, and computer science faculty; designing the user interaction model; shaping the frontend UI; structuring the database content; and developing prompts for grounded, advisor-ready recommendations.
-              </p>
-            </div>
+        <div class="page-content detail-window case-study">
+          <a class="back-link" href="#overview" data-view-link="overview">All projects</a>
+          <header class="case-header">
+            <p class="eyebrow">May 2026–present · University of Pittsburgh</p>
+            <h1 id="pantherways-title">PantherWays</h1>
+            <p class="case-intro">A conversational AI for academic planning, with student-reviewed briefs that support a conversation with an advisor.</p>
+            <ul class="project-tags" aria-label="Project topics"><li data-tag="hci">HCI</li><li data-tag="llm">LLM</li><li data-tag="rag">RAG</li><li data-tag="education">Education</li></ul>
           </header>
+          <dl class="case-facts"><div><dt>My role</dt><dd>Frontend lead · Primary Study Coordinator</dd></div><div><dt>Collaborators</dt><dd>Office of the Provost &amp; Pitt Research<br>Robert Cunningham &amp; Adam Lee</dd></div><div><dt>Status</dt><dd>In development · IRB-approved pilot planned</dd></div></dl>
+          <section class="case-block"><h2>The problem</h2><p>Students piece together courses, degree requirements, and campus opportunities across different systems. Advisors want time for holistic guidance, but routine planning questions take up much of the conversation. Our question is how a conversational AI can support that preparation while preserving a meaningful role for the student and advisor.</p></section>
+          <section class="case-block"><h2>From a conversation to an advising meeting</h2><ol class="workflow"><li><strong>Explore goals</strong><span>Follow-up questions surface interests, concerns, and workload.</span></li><li><strong>Ground the draft</strong><span>Retrieval connects suggestions to Pitt-specific information.</span></li><li><strong>Review &amp; choose</strong><span>Students correct the advisor brief and decide what to share.</span></li><li><strong>Meet an advisor</strong><span>The brief becomes a starting point for human review.</span></li></ol></section>
+          <section class="case-block"><h2>My contribution</h2><div class="case-columns"><div><h3>Interface &amp; consent</h3><p>I lead frontend design and development, iterating with faculty and university stakeholders. I designed follow-up questions and stepwise confirmation for the advisor brief, with explanations of the privacy boundary before sharing.</p></div><div><h3>Study design &amp; coordination</h3><p>I led IRB documentation and serve as Primary Study Coordinator. I designed a five-instrument evaluation covering factual accuracy, advisor-reviewed plan concordance, usability (SUS), and student confidence.</p></div></div></section>
+          <section class="case-block evidence-block"><p class="eyebrow">Evidence &amp; current status</p><h2>Checked on a test set. Preparing for a pilot.</h2><div class="case-columns"><div><h3>50 self-designed test cases</h3><p>I verified all 50 responses as factually correct on this set. This is a bounded development check; it does not establish general accuracy or learning outcomes.</p></div><div><h3>Target: 40 students &amp; 4 advisors</h3><p>The IRB-approved pilot is planned to compare standard resources with resources plus PantherWays, following students from planning through an advisor meeting. Pilot outcome data are not yet reported.</p></div></div></section>
+          <section class="case-block"><h2>What I want to learn</h2><p>Can students explain a recommendation’s tradeoffs, verify its assumptions, and revise it when their goals change? I want to examine how the interface shapes those decisions, alongside planning quality and the usefulness of the advisor brief.</p><p>We are preparing a poster manuscript for CHI 2027 and a manuscript for ACM Learning at Scale 2027. Both are works in preparation.</p><a class="button-link" href="assets/documents/PantherWays_Demo_Nov_2026.pdf" target="_blank" rel="noreferrer">Read the November 2026 demo <span class="file-type">PDF</span></a></section>
         </div>
       </section>
 
       <section class="page-window" id="llm-annotator" data-view="llm-annotator" aria-labelledby="llm-annotator-title">
-        <div class="page-content detail-window">
-          <header class="detail-header archive-header">
-            <div>
-              <h2 id="llm-annotator-title">LLM Annotator</h2>
-              <p class="detail-date">In development</p>
-              <ul class="project-tags" aria-label="Project topics">
-                <li data-tag="llm">LLM</li>
-                <li data-tag="nlp">NLP</li>
-                <li data-tag="hci">HCI</li>
-                <li data-tag="qualitative-research">Qualitative Research</li>
-              </ul>
-            </div>
-            <div>
-              <p>
-                LLM Annotator was built by the McLearn Lab in 2026 to leverage large language models (LLMs) for qualitative annotation of natural language data.
-              </p>
-              <p>
-                My work includes polishing the frontend UI, refactoring the code structure, and exploring interaction patterns that make the annotation workflow more approachable for non-technical users.
-              </p>
-            </div>
+        <div class="page-content detail-window case-study">
+          <a class="back-link" href="#overview" data-view-link="overview">All projects</a>
+          <header class="case-header">
+            <p class="eyebrow">July–November 2026 · Project work at McLearn Lab</p>
+            <h1 id="llm-annotator-title">LLM Annotator</h1>
+            <p class="case-intro">Making qualitative annotation easier to inspect, configure, and recover when a model run fails.</p>
+            <ul class="project-tags" aria-label="Project topics"><li data-tag="llm">LLM</li><li data-tag="nlp">NLP</li><li data-tag="qualitative-research">Qualitative Research</li></ul>
           </header>
+          <dl class="case-facts"><div><dt>My role</dt><dd>Interface development · Model integration · Task recovery</dd></div><div><dt>Context</dt><dd>McLearn Lab, CMU HCII<br>Working with Daniel Pollock</dd></div><div><dt>Tools</dt><dd>Python · JavaScript · HTML/CSS · LiteLLM</dd></div></dl>
+          <section class="case-block"><h2>The problem</h2><p>Researchers define qualitative codes in a codebook, then ask a language model to apply those codes to their data. The workflow needs to make the instructions inspectable, connect a model choice to the right provider, and offer a way to continue when a run fails.</p></section>
+          <section class="case-block"><h2>Making coding instructions visible</h2><div class="case-columns"><div><p>I revised the codebook-builder interface and replaced “schema” with “codebook” throughout the project so the tool uses researchers’ own terminology.</p><p>I added prompts-only export and saved prompts as Markdown files. Researchers can inspect the instructions separately from their annotation results.</p></div><figure class="source-shot"><button class="archive-thumb" type="button" data-gallery-item aria-label="Enlarge codebook builder screenshot"><img src="assets/images/llm-annotator/codebook-builder.jpg" alt="Codebook builder with dataset, label configuration, prompt, and export controls" width="317" height="431" loading="lazy"></button><figcaption>Codebook-builder interface from my project portfolio.</figcaption></figure></div></section>
+          <section class="case-block"><h2>Connecting model choice to execution</h2><div class="case-columns"><div><p>I refactored the model catalog and selection logic and fixed compatibility issues between model choices and providers.</p><p>I integrated LiteLLM into model handling to support OpenAI, Anthropic, and Google models, including Claude provider configuration and environment-variable handling, and improved model-run error handling.</p></div><figure class="source-shot"><button class="archive-thumb" type="button" data-gallery-item aria-label="Enlarge model configuration screenshot"><img src="assets/images/llm-annotator/model-configuration.jpg" alt="Model selection and provider configuration interface above codebook and annotation controls" width="339" height="431" loading="lazy"></button><figcaption>Model and provider controls from the supplied portfolio.</figcaption></figure></div></section>
+          <section class="case-block"><h2>Recovering from an interrupted run</h2><dl class="decision-list"><div><dt>Track progress</dt><dd>Added progress tracking and output-folder management so researchers can follow a run and find its results.</dd></div><div><dt>Retry failed tasks</dt><dd>Changed recovery mode to rerun tasks recorded as failed, targeting unfinished work.</dd></div><div><dt>Restart separately</dt><dd>Implemented a distinct restart option in the post-codebook workflow.</dd></div></dl></section>
+          <section class="case-block evidence-block"><p class="eyebrow">Research reflection · Proposed evaluation</p><h2>Can another researcher reconstruct a run?</h2><p>I would ask a researcher to locate the saved prompt, identify the model used, and recover a failed task. I would observe hesitation and ask them to explain which outputs came from the retry. This walkthrough is a proposed next step, rather than a completed usability finding.</p></section>
+          <section class="case-block"><h2>Connecting the tool to research</h2><p>The platform supports work on Socratic Dialogue for Reflection in the Decimal Point learning game. My related analysis contributions include student–outcome matching checks, calculation verification, and documentation.</p><div class="intro-links"><a class="button-link" href="assets/documents/LLM_Annotator_Portfolio.pdf" target="_blank" rel="noreferrer">Read the project portfolio <span class="file-type">PDF</span></a><a class="project-link" href="#decimal-point" data-view-link="decimal-point">Explore the learning research</a></div></section>
         </div>
       </section>
 
       <section class="page-window" id="heritage-roots" data-view="heritage-roots" aria-labelledby="heritage-roots-title">
-        <div class="page-content detail-window">
-          <header class="detail-header archive-header">
-            <div>
-              <h2 id="heritage-roots-title">Heritage Roots</h2>
-              <p class="detail-date">In development</p>
-              <ul class="project-tags" aria-label="Project topics">
-                <li data-tag="web-app">Web App</li>
-                <li data-tag="hci">HCI</li>
-                <li data-tag="language-learning">Language Learning</li>
-                <li data-tag="cultural-heritage">Cultural Heritage</li>
-              </ul>
-            </div>
-            <div>
-              <p>
-                Heritage Roots is a cultural preservation and education project developed by researchers at the University of Pittsburgh and collaborating institutions in partnership with Indigenous communities in Ecuador. My contribution focuses on a web app that supports Kichwa language learning.
-              </p>
-              <p>
-                My work includes developing the language-learning web app, designing and building the MySQL database schema, and creating game-based language-learning activities.
-              </p>
-              <p>
-                <a class="project-link" href="https://heritageroots.pitt.edu/" target="_blank" rel="noreferrer">Visit Heritage Roots</a>
-              </p>
-            </div>
+        <div class="page-content detail-window case-study">
+          <a class="back-link" href="#overview" data-view-link="overview">All projects</a>
+          <header class="case-header">
+            <p class="eyebrow">Summer 2026–present · NOUR Fellowship &amp; senior capstone</p>
+            <h1 id="heritage-roots-title">Heritage Roots</h1>
+            <p class="case-intro">Prototyping language-learning experiences with Indigenous cultural and linguistic expertise.</p>
+            <ul class="project-tags" aria-label="Project topics"><li data-tag="hci">HCI</li><li data-tag="web-app">React</li><li data-tag="language-learning">Language Learning</li><li data-tag="cultural-heritage">Cultural Heritage</li></ul>
           </header>
+          <dl class="case-facts"><div><dt>My role</dt><dd>UI design · React implementation · Prototyping</dd></div><div><dt>Context</dt><dd>Learning Technologies Lab, Pitt<br>Advisor: Dmitriy Babichenko</dd></div><div><dt>Tools</dt><dd>React · Python · Twilio</dd></div></dl>
+          <section class="case-block"><h2>Language, culture, and interaction</h2><p>Heritage Roots is a language-learning and cultural-preservation collaboration at the University of Pittsburgh and partner institutions. Working with local experts and Kichwa scholars has made me attentive to whose knowledge informs the activities we build.</p></section>
+          <section class="case-block"><h2>From a messaging prototype to a web app</h2><dl class="decision-list"><div><dt>Summer 2026 · NOUR Fellowship</dt><dd>I prototyped a WhatsApp-based Kichwa learning experience with Python and Twilio, using branching game flows and multilingual interactions, and presented it at the NOUR Summer Research Poster Session.</dd></div><div><dt>Fall 2026 · Senior capstone</dt><dd>Our approximately five-person team extended the prototype into a React application supporting Amazonian Kichwa and Bolivian Quechua. I took responsibility for UI design and React implementation.</dd></div><div><dt>Interface iteration</dt><dd>I completed at least four rounds of interface iteration based on preliminary user feedback, alongside collaboration with local experts and Kichwa scholars.</dd></div></dl></section>
+          <section class="case-block evidence-block"><p class="eyebrow">Reflection &amp; next steps</p><h2>Connect activities to learning evidence.</h2><p>The work has progressed from a messaging prototype to a web application. Evaluating what learners gain remains a next step. Our team plans field research in Ecuador in spring 2027; that research and its findings are not yet complete.</p></section>
+          <p><a class="button-link" href="https://heritageroots.pitt.edu/" target="_blank" rel="noreferrer">Visit Heritage Roots</a></p>
         </div>
       </section>
 
       <section class="page-window" id="hackathons" data-view="hackathons" aria-labelledby="hackathons-title">
         <div class="page-content">
-          <h1 id="hackathons-title" class="sr-only">Hackathons</h1>
+          <a class="back-link" href="#overview" data-view-link="overview">All projects</a>
+          <h1 id="hackathons-title" class="page-title">Hackathons</h1>
+          <p class="category-intro">Small teams, working prototypes, and ideas built under a deadline.</p>
 
           <div class="icon-grid">
             <a class="desktop-file project-file" href="#handyband" data-view-link="handyband">
@@ -346,6 +368,7 @@
 
       <section class="page-window" id="handyband" data-view="handyband" data-parent-view="hackathons" aria-labelledby="handyband-title">
         <div class="page-content detail-window">
+          <a class="back-link" href="#hackathons" data-view-link="hackathons">All hackathons</a>
           <header class="detail-header archive-header">
             <div>
               <h2 id="handyband-title">HandyBand</h2>
@@ -401,6 +424,7 @@
 
       <section class="page-window" id="the-anxiety-time-machine" data-view="the-anxiety-time-machine" data-parent-view="hackathons" aria-labelledby="anxiety-time-machine-title">
         <div class="page-content detail-window">
+          <a class="back-link" href="#hackathons" data-view-link="hackathons">All hackathons</a>
           <header class="detail-header archive-header">
             <div>
               <h2 id="anxiety-time-machine-title">The Anxiety Time Machine</h2>
@@ -482,10 +506,11 @@
 
       <section class="page-window" id="the-playable-archive" data-view="the-playable-archive" aria-labelledby="playable-archive-title">
         <div class="page-content detail-window">
+          <a class="back-link" href="#overview" data-view-link="overview">All projects</a>
           <header class="detail-header archive-header">
             <div>
               <h2 id="playable-archive-title">The Playable Archive</h2>
-              <p class="detail-date">Oct 2025 &ndash; Feb 2026</p>
+              <p class="detail-date">Fall 2025 &ndash; Spring 2026</p>
               <ul class="project-tags" aria-label="Project topics">
                 <li data-tag="hci">HCI</li>
                 <li data-tag="vr">VR</li>
@@ -494,7 +519,10 @@
             </div>
             <div>
               <p>
-                A research project that turns digital archives into social virtual museum worlds, making large cultural collections explorable, curatable, and conversational across platforms.
+                A research project exploring Charles “Teenie” Harris’s photographs through a virtual museum experience. The project investigates how people encounter and discuss photographic archives in VR.
+              </p>
+              <p>
+                Working with Pat Healy at Pitt’s Learning Technologies Lab, I conducted dyadic interviews and transcribed recordings. The gallery below shows the team’s archive experience; my contribution focused on user research.
               </p>
               <p>
                 <a class="project-link" href="https://www.playablearchive.com/" target="_blank" rel="noreferrer">https://www.playablearchive.com/</a>
@@ -504,39 +532,39 @@
           <div class="archive-gallery" aria-label="The Playable Archive screenshots">
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="0">
-                <img src="assets/images/playable-archive/gallery-01.png" alt="A dark virtual museum gallery with framed archival photographs on the walls" decoding="async">
+                <img loading="lazy" src="assets/images/playable-archive/gallery-01.webp" width="1600" height="900" alt="A dark virtual museum gallery with framed archival photographs on the walls" decoding="async">
               </button>
-              <figcaption>gallery-01.png</figcaption>
+              <figcaption>Exploring photographs in a virtual gallery</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="1">
-                <img src="assets/images/playable-archive/gallery-02.png" alt="The Playable Archive featured collections screen" loading="lazy" decoding="async">
+                <img src="assets/images/playable-archive/gallery-02.webp" width="1600" height="900" alt="The Playable Archive featured collections screen" loading="lazy" decoding="async">
               </button>
-              <figcaption>gallery-02.png</figcaption>
+              <figcaption>Browsing featured collections</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="2">
-                <img src="assets/images/playable-archive/gallery-03.png" alt="The item detail interface with visitor comments and archival metadata" loading="lazy" decoding="async">
+                <img src="assets/images/playable-archive/gallery-03.webp" width="1600" height="900" alt="The item detail interface with visitor comments and archival metadata" loading="lazy" decoding="async">
               </button>
-              <figcaption>gallery-03.png</figcaption>
+              <figcaption>Photograph details, metadata, and visitor comments</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="3">
-                <img src="assets/images/playable-archive/gallery-04.png" alt="The archive search interface showing Freedom House photo results" loading="lazy" decoding="async">
+                <img src="assets/images/playable-archive/gallery-04.webp" width="1600" height="900" alt="The archive search interface showing Freedom House photo results" loading="lazy" decoding="async">
               </button>
-              <figcaption>gallery-04.png</figcaption>
+              <figcaption>Searching the Freedom House collection</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="4">
-                <img src="assets/images/playable-archive/gallery-05.png" alt="A bright virtual museum hall for the Charles Teenie Harris collection" loading="lazy" decoding="async">
+                <img src="assets/images/playable-archive/gallery-05.webp" width="1600" height="900" alt="A bright virtual museum hall for the Charles Teenie Harris collection" loading="lazy" decoding="async">
               </button>
-              <figcaption>gallery-05.png</figcaption>
+              <figcaption>The Charles “Teenie” Harris collection</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="5">
-                <img src="assets/images/playable-archive/gallery-06.png" alt="A bright virtual museum gallery with benches and large archival portraits" loading="lazy" decoding="async">
+                <img src="assets/images/playable-archive/gallery-06.webp" width="1600" height="900" alt="A bright virtual museum gallery with benches and large archival portraits" loading="lazy" decoding="async">
               </button>
-              <figcaption>gallery-06.png</figcaption>
+              <figcaption>A gallery with seating and archival portraits</figcaption>
             </figure>
           </div>
         </div>
@@ -544,7 +572,9 @@
 
       <section class="page-window" id="game-jam" data-view="game-jam" aria-labelledby="game-jam-title">
         <div class="page-content">
-          <h1 id="game-jam-title" class="sr-only">Game Jams</h1>
+          <a class="back-link" href="#overview" data-view-link="overview">All projects</a>
+          <h1 id="game-jam-title" class="page-title">Game Jams</h1>
+          <p class="category-intro">Narrative design and Unity prototypes about everyday systems and imagined worlds.</p>
 
           <div class="icon-grid">
             <a class="desktop-file project-file" href="#game-jam-black-friday" data-view-link="game-jam-black-friday">
@@ -567,6 +597,7 @@
 
       <section class="page-window" id="game-jam-black-friday" data-view="game-jam-black-friday" aria-labelledby="black-friday-title">
         <div class="page-content detail-window">
+          <a class="back-link" href="#game-jam" data-view-link="game-jam">All game jams</a>
           <header class="detail-header archive-header">
             <div>
               <h2 id="black-friday-title">Game Jam: Black Friday</h2>
@@ -590,43 +621,43 @@
           <div class="archive-gallery" aria-label="Black Friday screenshots">
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="0">
-                <img src="assets/images/game-jam/black-friday/black-friday-start-menu.png" alt="Black Friday start menu with Start Game and How To Play buttons" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/black-friday/black-friday-start-menu.webp" width="1600" height="1000" alt="Black Friday start menu with Start Game and How To Play buttons" loading="lazy" decoding="async">
               </button>
               <figcaption>Start menu</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="1">
-                <img src="assets/images/game-jam/black-friday/black-friday-how-to-play.png" alt="Black Friday how to play screen with story setup and control instructions" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/black-friday/black-friday-how-to-play.webp" width="1600" height="1000" alt="Black Friday how to play screen with story setup and control instructions" loading="lazy" decoding="async">
               </button>
               <figcaption>How to play</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="2">
-                <img src="assets/images/game-jam/black-friday/black-friday-store-overview.png" alt="Black Friday store overview with shop sections, player character, timer, and cart total" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/black-friday/black-friday-store-overview.webp" width="1600" height="1000" alt="Black Friday store overview with shop sections, player character, timer, and cart total" loading="lazy" decoding="async">
               </button>
               <figcaption>Store overview</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="3">
-                <img src="assets/images/game-jam/black-friday/black-friday-customer-dialogue-01.png" alt="Black Friday customer dialogue with response choices" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/black-friday/black-friday-customer-dialogue-01.webp" width="1600" height="1000" alt="Black Friday customer dialogue with response choices" loading="lazy" decoding="async">
               </button>
               <figcaption>Customer dialogue</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="4">
-                <img src="assets/images/game-jam/black-friday/black-friday-clothing-selection.png" alt="Black Friday clothing selection screen with dresses and prices" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/black-friday/black-friday-clothing-selection.webp" width="1600" height="1000" alt="Black Friday clothing selection screen with dresses and prices" loading="lazy" decoding="async">
               </button>
               <figcaption>Clothing selection</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="5">
-                <img src="assets/images/game-jam/black-friday/black-friday-customer-dialogue-02.png" alt="Black Friday customer dialogue about choosing pajamas" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/black-friday/black-friday-customer-dialogue-02.webp" width="1600" height="1000" alt="Black Friday customer dialogue about choosing pajamas" loading="lazy" decoding="async">
               </button>
               <figcaption>Dialogue choice</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="6">
-                <img src="assets/images/game-jam/black-friday/black-friday-checkout-result.png" alt="Black Friday checkout result screen with a receipt and restart button" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/black-friday/black-friday-checkout-result.webp" width="1600" height="1000" alt="Black Friday checkout result screen with a receipt and restart button" loading="lazy" decoding="async">
               </button>
               <figcaption>Checkout result</figcaption>
             </figure>
@@ -636,6 +667,7 @@
 
       <section class="page-window" id="game-jam-paperworkx" data-view="game-jam-paperworkx" aria-labelledby="paperworkx-title">
         <div class="page-content detail-window">
+          <a class="back-link" href="#game-jam" data-view-link="game-jam">All game jams</a>
           <header class="detail-header archive-header">
             <div>
               <h2 id="paperworkx-title">Game Jam: Paperworkx</h2>
@@ -662,31 +694,31 @@
           <div class="archive-gallery" aria-label="Paperworkx screenshots">
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="0">
-                <img src="assets/images/game-jam/paperworkx/paperworkx-opening-transmission.png" alt="Paperworkx opening transmission screen saying Mars has been colonized by robots" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/paperworkx/paperworkx-opening-transmission.webp" width="1600" height="1000" alt="Paperworkx opening transmission screen saying Mars has been colonized by robots" loading="lazy" decoding="async">
               </button>
               <figcaption>Opening transmission</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="1">
-                <img src="assets/images/game-jam/paperworkx/paperworkx-office-terminal.png" alt="Paperworkx office scene with the robot character moving between computer terminals" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/paperworkx/paperworkx-office-terminal.webp" width="1600" height="1000" alt="Paperworkx office scene with the robot character moving between computer terminals" loading="lazy" decoding="async">
               </button>
               <figcaption>Office terminal</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="2">
-                <img src="assets/images/game-jam/paperworkx/paperworkx-immigration-form.png" alt="Paperworkx Martian Colonial Transit Application with a multiple choice immigration question" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/paperworkx/paperworkx-immigration-form.webp" width="1600" height="1000" alt="Paperworkx Martian Colonial Transit Application with a multiple choice immigration question" loading="lazy" decoding="async">
               </button>
               <figcaption>Immigration form</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="3">
-                <img src="assets/images/game-jam/paperworkx/paperworkx-reminder-sign.png" alt="Paperworkx reminder sign saying if you see something, say something" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/paperworkx/paperworkx-reminder-sign.webp" width="1600" height="1000" alt="Paperworkx reminder sign saying if you see something, say something" loading="lazy" decoding="async">
               </button>
               <figcaption>Environmental storytelling</figcaption>
             </figure>
             <figure class="archive-shot">
               <button class="archive-thumb" type="button" data-gallery-item="4">
-                <img src="assets/images/game-jam/paperworkx/paperworkx-narrative-design-award.png" alt="Paperworkx team members holding board games after winning the Narrative Design award" loading="lazy" decoding="async">
+                <img src="assets/images/game-jam/paperworkx/paperworkx-narrative-design-award.webp" width="1600" height="1143" alt="Paperworkx team members holding board games after winning the Narrative Design award" loading="lazy" decoding="async">
               </button>
               <figcaption>Narrative Design #1</figcaption>
             </figure>
@@ -706,6 +738,7 @@
               </div>
             </div>
           </header>
+          <p class="section-intro">Published papers, a preprint under review, and manuscripts in preparation are labeled separately below. Status reflects my December 2026 CV.</p><h3 class="group-title">Published &amp; under review</h3>
           <ol class="publication-list">
             <li class="publication-entry">
               <div class="publication-meta">
@@ -723,7 +756,7 @@
                 <p class="publication-date">June 2025</p>
               </div>
               <div class="publication-body">
-                <h3>Blood Biomarker-Based Machine Learning Triaging Model for Predicting the Risk of Cognitive Decline Progression</h3>
+                <h3>Blood Biomarker-Based Machine Learning Triaging Model for Predicting the Risk of Cognitive Decline Progression from Mild Cognitive Impairment</h3>
                 <p class="publication-authors">Jiuyue Yin, <strong>Xiaoyue Yu</strong>, Jiayi Pan, Guangwu Qian.</p>
                 <p class="publication-venue">2025 IEEE 2nd International Conference on Deep Learning and Computer Vision (DLCV).</p>
                 <p><a class="project-link" href="https://doi.org/10.1109/DLCV65218.2025.11088776" target="_blank" rel="noreferrer">doi:10.1109/DLCV65218.2025.11088776</a></p>
@@ -734,12 +767,18 @@
                 <p class="publication-date">May 2025</p>
               </div>
               <div class="publication-body">
-                <h3>Drivers&rsquo; Intervention Tendency and Trust Dynamics During Interactions with Automated Vehicles</h3>
+                <h3>Drivers&rsquo; Intervention Tendency and Trust Dynamics During Interactions with Automated Vehicles in Potential Hazard Scenarios</h3>
                 <p class="publication-authors">Yuzhou Wu, Danduo Huang, <strong>Xiaoyue Yu</strong>, Yanchun Wang, Wenjing Qin, Xiaomei Tan.</p>
                 <p class="publication-venue">HCI International 2025 Posters.</p>
                 <p><a class="project-link" href="https://doi.org/10.1007/978-3-031-94159-7_44" target="_blank" rel="noreferrer">doi:10.1007/978-3-031-94159-7_44</a></p>
               </div>
             </li>
+          </ol>
+          <h3 class="group-title">Work in progress</h3>
+          <ol class="publication-list">
+            <li class="publication-entry"><div class="publication-meta"><p class="publication-date">In preparation</p></div><div class="publication-body"><h3>One Student, Many Systems: Designing Interfaces for Coordinated Student Support</h3><p class="publication-authors"><strong>Xiaoyue Yu</strong>, Raphael Adewale, Leo Schumann, April Belback, Adam Lee, Robert Cunningham.</p><p class="publication-venue">Poster manuscript in preparation for submission to CHI 2027.</p></div></li>
+            <li class="publication-entry"><div class="publication-meta"><p class="publication-date">In preparation</p></div><div class="publication-body"><h3>Navigating the University Experience: A Conversational AI Advisor for Undergraduate Academic, Co-Curricular, and Professional Development</h3><p class="publication-authors">Raphael Adewale, <strong>Xiaoyue Yu</strong>, Leo Schumann, April Belback, Adam Lee, Robert Cunningham.</p><p class="publication-venue">Working title. Manuscript in preparation for submission to ACM Learning at Scale 2027.</p></div></li>
+            <li class="publication-entry"><div class="publication-meta"><p class="publication-date">Unpublished manuscript</p></div><div class="publication-body"><h3>Virtual Reality Locomotion Preferences and Challenges Among University Students and African American Senior Citizens</h3><p class="publication-authors">Pat Healy, Anastasia Chapin-Fortin, Bilal Rashidzada, Nickhil Niranjan, <strong>Xiaoyue Yu</strong>, et al.</p><p class="publication-venue">University of Pittsburgh, 2026. Unpublished manuscript.</p></div></li>
           </ol>
         </div>
       </section>
@@ -757,15 +796,15 @@
               <div class="research-meta">
                 <h3 class="research-name">Office of the Senior Vice Chancellor for Research (SVCR) &amp; Office of the Provost</h3>
                 <p class="research-org">University of Pittsburgh</p>
-                <p class="research-role">Research Intern, Project Lead</p>
+                <p class="research-role">Research and Development Intern, Conversational AI</p>
                 <p class="research-pi">Working with: <a class="project-link" href="https://www.research.pitt.edu/people/robert-k-cunningham" target="_blank" rel="noreferrer">Dr. Rob Cunningham</a> &amp; <a class="project-link" href="https://www.provost.pitt.edu/people/adam-lee" target="_blank" rel="noreferrer">Dr. Adam Lee</a></p>
                 <p class="research-date">May 2026 &ndash; Present</p>
               </div>
               <div class="research-body">
                 <ul>
-                  <li>Lead <a class="project-link" href="#pantherways" data-view-link="pantherways">PantherWays</a>, a retrieval-augmented conversational AI tool that helps Pitt undergraduates explore their goals and connect with academic advising.</li>
-                  <li>Coordinate interviews and collaboration with academic advisors and faculty across psychology, English, and computer science to guide the interaction design.</li>
-                  <li>Design the user interaction model and frontend UI, structure the database content, and develop prompts for recommendations grounded in Pitt data, student summaries, and advisor briefs.</li>
+                  <li>Lead frontend design and development for <a class="project-link" href="#pantherways" data-view-link="pantherways">PantherWays</a>, a conversational AI academic-planning system.</li>
+                  <li>Designed follow-up questions and a student-reviewed advisor-brief workflow, iterating with interdisciplinary faculty and university stakeholders.</li>
+                  <li>Serve as Primary Study Coordinator for an IRB-approved study targeting 40 students and 4 advisors; led IRB documentation and designed a five-instrument evaluation.</li>
                 </ul>
               </div>
             </li>
@@ -775,14 +814,14 @@
                 <h3 class="research-name">McLearn Lab</h3>
                 <p class="research-org">Human-Computer Interaction Institute (HCII), Carnegie Mellon University</p>
                 <p class="research-role">Research Intern</p>
-                <p class="research-pi">PI: Prof. Bruce M. McLaren &middot; Mentors: Daniel Pollock, Hayden Stec</p>
-                <p class="research-date">Apr 2026 &ndash; Present</p>
+                <p class="research-pi">Advisors: Daniel Pollock &amp; Bruce M. McLaren</p>
+                <p class="research-date">May 2026 &ndash; Present</p>
               </div>
               <div class="research-body">
                 <ul>
                   <li>Extended an LLM-powered tool that automates qualitative annotation of natural-language research data for HCI and learning-science workflows.</li>
-                  <li>Refactored the Python codebase into modular components, redesigned the researcher-facing UI, and integrated the OpenAI API with checkpoint-based recovery for long-running tasks.</li>
-                  <li>Ran an independent data-mining study on <em>Decimal Point</em>, an educational game, analyzing student logs with DataShop metrics (AIC, BIC, RMSE).</li>
+                  <li>Refactored model and provider handling with LiteLLM to support OpenAI, Anthropic, and Google models; improved the codebook builder, prompt export, and recovery of failed annotation tasks.</li>
+                  <li>Evaluated <em>Decimal Point</em> knowledge-component models with AIC/BIC, cross-validation RMSE, and learning curves. Contribute analysis checks and documentation to an ongoing reflection-dialogue study in a 28-student cohort.</li>
                 </ul>
               </div>
             </li>
@@ -798,8 +837,8 @@
               <div class="research-body">
                 <ul>
                   <li>Awarded the 2026 NOUR Fellowship to lead independent HCI research under faculty mentorship.</li>
-                  <li>Developing a Kichwa language-learning web app for language preservation &mdash; designing the MySQL schema, E-R diagram, and game-based learning activities around Indigenous cultural values.</li>
-                  <li>Led user interviews, IRB compliance, and thematic analysis for two VR projects, including <em>The Playable Archive</em> (Secondary Study Coordinator) and a VR locomotion study.</li>
+                  <li>Prototyped a WhatsApp-based Kichwa learning experience using Python and Twilio during the NOUR Fellowship, then extended it into a React web application with the capstone team and cultural experts.</li>
+                  <li>Conducted dyadic interviews and transcribed recordings for <em>The Playable Archive</em>. In a separate VR locomotion study, conducted interviews, coded transcripts, and contributed to manuscript writing.</li>
                 </ul>
               </div>
             </li>
@@ -814,9 +853,8 @@
               </div>
               <div class="research-body">
                 <ul>
-                  <li>Researched eye-tracking integration with LLMs to infer user cognitive intent while reading AI-generated text.</li>
-                  <li>Investigated RLHF-inspired alignment by modeling simulated versus empirical gaze patterns to capture implicit reading preferences.</li>
-                  <li>Built a Python backend prototype linking gaze-stream data with LLM pipelines to generate real-time context annotations without explicit prompts.</li>
+                  <li>Studied an eye-tracking prototype for human–AI interaction.</li>
+                  <li>Gained introductory exposure to reinforcement learning from human feedback (RLHF).</li>
                 </ul>
               </div>
             </li>
@@ -827,19 +865,38 @@
                 <p class="research-org">Sichuan University&ndash;Pittsburgh Institute, Chengdu, China</p>
                 <p class="research-role">Research Assistant</p>
                 <p class="research-pi">PI: Dr. Xiaomei Tan</p>
-                <p class="research-date">Oct 2023 &ndash; Jun 2025</p>
+                <p class="research-date">Oct 2023 &ndash; Jul 2025</p>
               </div>
               <div class="research-body">
                 <ul>
                   <li>Investigated human factors and user trust dynamics in Level 2 autonomous driving under hazard scenarios.</li>
-                  <li>Managed experimental protocols, participant recruitment, and fNIRS cerebral hemodynamic data collection &mdash; contributing to a published HCII 2025 poster and an SSRN submission under review.</li>
+                  <li>Designed the interview protocol and questionnaire, moderated sessions with all 12 participants, and conducted thematic analysis for the poster study. Contributed literature review, writing, and fNIRS experiment design to the related manuscript under review.</li>
                 </ul>
               </div>
             </li>
           </ol>
         </div>
       </section>
+      <section class="page-window" id="decimal-point" data-view="decimal-point" aria-labelledby="decimal-point-title">
+        <div class="page-content detail-window case-study">
+          <a class="back-link" href="#overview" data-view-link="overview">All projects</a>
+          <header class="case-header">
+            <p class="eyebrow">May 2026–present · McLearn Lab, CMU HCII</p>
+            <h1 id="decimal-point-title">Decimal Point</h1>
+            <p class="case-intro">Examining what learning models capture, and checking the evidence behind AI-supported reflection.</p>
+            <ul class="project-tags" aria-label="Project topics"><li data-tag="education">Learning Analytics</li><li data-tag="llm">LLM</li><li data-tag="qualitative-research">Evaluation</li></ul>
+          </header>
+          <dl class="case-facts"><div><dt>My contribution</dt><dd>KC-model evaluation · Analysis verification</dd></div><div><dt>Methods</dt><dd>AIC/BIC · Cross-validation RMSE · Learning curves</dd></div><div><dt>Tools</dt><dd>DataShop · LLM annotation workflows</dd></div></dl>
+          <section class="case-block"><h2>Which skills does the model represent?</h2><p>I evaluated existing knowledge-component (KC) models for Decimal Point, an educational game, using AIC/BIC, cross-validation RMSE, and learning curves in DataShop.</p><p>A model combining two number-line components scored better on the evaluation metrics, but the available data were too limited to establish that the components reflected one skill. I retained the existing distinction. A better score alone did not justify losing an interpretable account of learning.</p></section>
+          <section class="case-block"><h2>Socratic Dialogue for Reflection</h2><p>In an ongoing study of an LLM tutor embedded in Decimal Point, we examine associations between dialogue patterns, prior knowledge, and learning gains in a 28-student cohort.</p><p>Working with Esma Kahveci, I contribute independent student–outcome matching checks, calculation verification, and analysis documentation. This work connects to the LLM annotation platform I help develop.</p></section>
+          <section class="case-block evidence-block"><p class="eyebrow">Current status</p><h2>Analysis in progress.</h2><p>The KC comparison supported retaining the existing model structure. The Socratic Dialogue for Reflection study is ongoing, with a manuscript in preparation for the Electronic Journal of e-Learning.</p></section>
+          <p><a class="project-link" href="#llm-annotator" data-view-link="llm-annotator">Explore the annotation workflow</a></p>
+        </div>
+      </section>
     </main>
+    <footer class="site-footer"><span>Xiaoyue “Helen” Yu</span><span>Updated <time datetime="2026-12-10">December 2026</time></span><a href="mailto:xiaoyueyu2025@gmail.com">Get in touch</a></footer>
+    <p class="sr-only" role="status" aria-live="polite" data-live-status></p>
+    <noscript><p class="noscript-note">JavaScript is needed to open project folders. You can still <a href="assets/documents/Xiaoyue_Helen_Yu_CV.pdf">read my CV</a> or <a href="mailto:xiaoyueyu2025@gmail.com">email me</a>.</p></noscript>
 
     <div class="overlay-layer" data-overlay-layer hidden>
       <section class="modal-window" data-overlay="about" role="dialog" aria-modal="true" aria-label="About Me" hidden>
@@ -851,19 +908,19 @@
           <p>I&rsquo;m Xiaoyue "Helen" Yu 禹晓月.</p>
           <p>
             I&rsquo;m a senior undergraduate student at the University of Pittsburgh, majoring in Information Science.<br>
-            I also have a dual degree in Industrial Engineering from Sichuan University, China.
+            I am also pursuing Industrial Engineering at Sichuan University. Both degrees are expected in May 2027.
           </p>
           <p>
-            I care about design, Human-AI Collaboration, and Education.<span class="cursor" aria-hidden="true">|</span>
+            I care about how people interpret AI recommendations, retain control over decisions, and learn with technology.<span class="cursor" aria-hidden="true">|</span>
           </p>
         </div>
       </section>
       <section class="modal-window image-viewer" data-overlay="gallery" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
-        <button class="image-viewer-close" type="button" data-close-overlay title="Close">&times;</button>
+        <button class="image-viewer-close" type="button" data-close-overlay title="Close" aria-label="Close image preview">&times;</button>
         <button class="image-viewer-nav image-viewer-prev" type="button" data-gallery-prev title="Previous image" aria-label="Previous image">
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5 8 12l7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
-        <img class="image-viewer-img" src="" alt="">
+        <img class="image-viewer-img" alt="">
         <button class="image-viewer-nav image-viewer-next" type="button" data-gallery-next title="Next image" aria-label="Next image">
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>

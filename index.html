@@ -19,8 +19,9 @@
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <svg class="icon-defs" aria-hidden="true" focusable="false">
-      <symbol id="icon-folder" viewBox="0 0 50 50">
-        <path d="M 5 4 C 3.3550302 4 2 5.3550302 2 7 L 2 16 L 2 18 L 2 43 C 2 44.64497 3.3550302 46 5 46 L 45 46 C 46.64497 46 48 44.64497 48 43 L 48 19 L 48 16 L 48 11 C 48 9.3550302 46.64497 8 45 8 L 18 8 C 18.08657 8 17.96899 8.000364 17.724609 7.71875 C 17.480227 7.437136 17.179419 6.9699412 16.865234 6.46875 C 16.55105 5.9675588 16.221777 5.4327899 15.806641 4.9628906 C 15.391504 4.4929914 14.818754 4 14 4 L 5 4 z M 5 6 L 14 6 C 13.93925 6 14.06114 6.00701 14.308594 6.2871094 C 14.556051 6.5672101 14.857231 7.0324412 15.169922 7.53125 C 15.482613 8.0300588 15.806429 8.562864 16.212891 9.03125 C 16.619352 9.499636 17.178927 10 18 10 L 45 10 C 45.56503 10 46 10.43497 46 11 L 46 13.1875 C 45.685108 13.07394 45.351843 13 45 13 L 5 13 C 4.6481575 13 4.3148915 13.07394 4 13.1875 L 4 7 C 4 6.4349698 4.4349698 6 5 6 z M 5 15 L 45 15 C 45.56503 15 46 15.43497 46 16 L 46 19 L 46 43 C 46 43.56503 45.56503 44 45 44 L 5 44 C 4.4349698 44 4 43.56503 4 43 L 4 18 L 4 16 C 4 15.43497 4.4349698 15 5 15 z"></path>
+      <symbol id="icon-folder" viewBox="0 0 24 24">
+        <path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M3 10h18" fill="none" stroke="currentColor" stroke-width="1.5"/>
       </symbol>
       <symbol id="icon-email" viewBox="0 0 24 24">
         <path fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3.5 6.5h17v11h-17z"></path>
@@ -60,19 +61,19 @@
 
         <span class="nav-heading">Portfolio</span>
         <a class="nav-item" href="#pantherways" data-view-link="pantherways">
-          <span class="nav-file-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/pitt-logo.png" alt=""></span>
+          <svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg>
           <span>PantherWays</span>
         </a>
         <a class="nav-item" href="#llm-annotator" data-view-link="llm-annotator">
-          <span class="nav-file-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/computer.svg" alt=""></span>
+          <svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg>
           <span>LLM Annotator</span>
         </a>
         <a class="nav-item" href="#heritage-roots" data-view-link="heritage-roots">
-          <span class="nav-file-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/heritage-tree.svg" alt=""></span>
+          <svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg>
           <span>Heritage Roots</span>
         </a>
         <a class="nav-item" href="#the-playable-archive" data-view-link="the-playable-archive">
-          <span class="nav-file-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/meta-quest-headset.svg" alt=""></span>
+          <svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg>
           <span>The Playable Archive</span>
         </a>
         <a class="nav-item" href="#hackathons" data-view-link="hackathons">
@@ -149,86 +150,65 @@
     <main class="site-shell" id="main-content" tabindex="-1">
       <section class="page-window active" id="overview" data-view="overview" aria-labelledby="overview-title">
         <div class="page-content">
-          <div class="workspace-label"><svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg> Helen’s workspace <span>Portfolio / 2026</span></div>
           <header class="overview-intro">
             <div>
-              <p class="eyebrow">Research · Design · Development</p>
               <h1 id="overview-title">Xiaoyue “Helen” Yu <span lang="zh">禹晓月</span></h1>
               <p class="overview-lead">Designing AI interactions that people can understand, question, and shape.</p>
               <p class="overview-bio">I study Information Science at Pitt and Industrial Engineering at Sichuan University, with both degrees expected in May 2027. My work connects human–AI interaction, learning, and informed decision-making.</p>
-              <div class="intro-links"><a class="button-link primary" href="#pantherways" data-view-link="pantherways">Explore my work</a><a class="button-link" href="assets/documents/Xiaoyue_Helen_Yu_CV.pdf" target="_blank" rel="noreferrer">Read my CV <span class="file-type">PDF</span></a><button class="text-button" type="button" data-open-overlay="about">A little about me</button></div>
+              <div class="intro-links"><a class="button-link primary" href="#pantherways" data-view-link="pantherways">Explore my work</a><a class="button-link" href="assets/documents/Xiaoyue_Helen_Yu_CV.pdf" target="_blank" rel="noreferrer">Read my CV <span class="file-type">PDF</span></a></div>
             </div>
             <img class="intro-portrait" src="assets/images/photo_me.jpg" alt="Xiaoyue Yu" width="144" height="176">
           </header>
 
-          <div class="section-heading"><h2>Selected work</h2><p>Open a folder to explore the project.</p></div>
+          <section class="selected-work" aria-labelledby="selected-work-title">
+            <div class="section-heading"><h2 id="selected-work-title">Selected work</h2></div>
+            <div class="work-grid">
+              <a class="work-card project-file" href="#pantherways" data-view-link="pantherways">
+                <div class="project-cover cover-pantherways" aria-hidden="true">
+                  <div class="cover-wordmark">PantherWays<span>Conversational AI for academic planning</span></div>
+                  <div class="planning-visual">
+                    <div class="planning-sheet plan-sheet"><span class="sheet-label">Student planning</span><span class="sheet-title">A plan shaped<br>around you.</span><div class="sheet-lines"><i></i><i></i><i></i></div><span class="sheet-chip">Goals &amp; interests</span></div>
+                    <div class="planning-sheet brief-sheet"><span class="sheet-label">Advisor brief</span><span class="sheet-title">Review.<br>Edit. Share.</span><div class="sheet-lines"><i></i><i></i></div><span class="sheet-chip">Student-confirmed</span></div>
+                  </div>
+                  <span class="cover-caption">Workflow illustration</span>
+                </div>
+                <div class="work-card-heading"><h3>PantherWays</h3><ul class="project-tags" aria-label="Project topics"><li data-tag="hci">HCI</li><li data-tag="llm">LLM</li></ul></div>
+                <p>Academic planning with student control and human advising.</p>
+              </a>
+              <a class="work-card project-file" href="#llm-annotator" data-view-link="llm-annotator">
+                <div class="project-cover cover-annotator" aria-hidden="true">
+                  <div class="cover-wordmark">LLM Annotator<span>From a codebook to annotated data</span></div>
+                  <div class="annotation-visual"><div class="mini-browser codebook-preview"><div class="mini-browser-bar"><i></i><i></i><i></i></div><img src="assets/images/llm-annotator/codebook-builder.jpg" alt="" width="317" height="431" loading="lazy"></div><div class="mini-browser model-preview"><div class="mini-browser-bar"><i></i><i></i><i></i></div><img src="assets/images/llm-annotator/model-configuration.jpg" alt="" width="339" height="431" loading="lazy"></div></div>
+                </div>
+                <div class="work-card-heading"><h3>LLM Annotator</h3><ul class="project-tags" aria-label="Project topics"><li data-tag="llm">LLM</li><li data-tag="qualitative-research">Research Tools</li></ul></div>
+                <p>Inspectable prompts, model integration, and recoverable runs.</p>
+              </a>
+              <a class="work-card project-file" href="#heritage-roots" data-view-link="heritage-roots">
+                <div class="project-cover cover-heritage" aria-hidden="true">
+                  <div class="cover-wordmark">Heritage Roots<span>Language, culture, and learning</span></div>
+                  <svg class="heritage-branch" viewBox="0 0 440 260" fill="none"><path d="M220 250V92M220 191C168 191 132 162 132 122M220 160C266 160 306 125 306 85M220 112C183 112 173 84 173 55" stroke="#52715a" stroke-width="3" stroke-linecap="round"/><path d="M132 122c-39-2-56-29-50-59 38-2 57 20 50 59ZM306 85c-2-36 20-60 52-60 8 33-9 60-52 60ZM173 55c-16-20-12-42 10-53 21 18 21 38-10 53ZM220 92c-10-35 3-65 33-78 23 30 11 65-33 78Z" fill="#d2dfc8" stroke="#718b6c" stroke-width="2"/></svg>
+                  <div class="heritage-label label-kichwa">Amazonian Kichwa</div><div class="heritage-label label-quechua">Bolivian Quechua</div>
+                  <span class="heritage-platform">WhatsApp prototype · React application</span>
+                </div>
+                <div class="work-card-heading"><h3>Heritage Roots</h3><ul class="project-tags" aria-label="Project topics"><li data-tag="language-learning">Learning</li><li data-tag="hci">HCI</li></ul></div>
+                <p>Language-learning experiences shaped with cultural expertise.</p>
+              </a>
+              <a class="work-card project-file" href="#the-playable-archive" data-view-link="the-playable-archive">
+                <div class="project-cover cover-archive"><img class="archive-cover-image" src="assets/images/playable-archive/gallery-05.webp" alt="The Playable Archive’s virtual gallery of Charles Teenie Harris’s photographs" width="1600" height="900" loading="lazy"><span class="archive-cover-label">The Playable Archive<span>Charles “Teenie” Harris collection</span></span></div>
+                <div class="work-card-heading"><h3>The Playable Archive</h3><ul class="project-tags" aria-label="Project topics"><li data-tag="hci">HCI</li><li data-tag="vr">VR</li></ul></div>
+                <p>User research on experiencing photographic archives in VR.</p>
+              </a>
+            </div>
+          </section>
 
-          <div class="icon-grid">
-            <a class="desktop-file project-file" href="#pantherways" data-view-link="pantherways">
-              <span class="asset-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/pitt-logo.png" alt=""></span>
-              <span class="file-name">PantherWays</span><span class="file-summary">AI academic planning, with students in control.</span>
-              <ul class="project-tags" aria-label="Project topics">
-                <li data-tag="hci">HCI</li>
-                <li data-tag="llm">LLM</li>
-              </ul>
-            </a>
-            <a class="desktop-file project-file" href="#llm-annotator" data-view-link="llm-annotator">
-              <span class="asset-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/computer.svg" alt=""></span>
-              <span class="file-name">LLM Annotator</span><span class="file-summary">Inspectable prompts and recoverable annotation runs.</span>
-              <ul class="project-tags" aria-label="Project topics">
-                <li data-tag="llm">LLM</li>
-                <li data-tag="nlp">NLP</li>
-              </ul>
-            </a>
-            <a class="desktop-file project-file" href="#heritage-roots" data-view-link="heritage-roots">
-              <span class="asset-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/heritage-tree.svg" alt=""></span>
-              <span class="file-name">Heritage Roots</span><span class="file-summary">Language learning shaped with cultural expertise.</span>
-              <ul class="project-tags" aria-label="Project topics">
-                <li data-tag="web-app">Web App</li>
-                <li data-tag="hci">HCI</li>
-              </ul>
-            </a>
-            <a class="desktop-file project-file" href="#the-playable-archive" data-view-link="the-playable-archive">
-              <span class="asset-icon project-folder" aria-hidden="true"><img class="project-folder-mark" src="assets/icons/meta-quest-headset.svg" alt=""></span>
-              <span class="file-name">The Playable Archive</span><span class="file-summary">Interviewing people about a photographic VR archive.</span>
-              <ul class="project-tags" aria-label="Project topics">
-                <li data-tag="hci">HCI</li>
-                <li data-tag="vr">VR</li>
-              </ul>
-            </a>
-            <a class="desktop-file project-file" href="#hackathons" data-view-link="hackathons">
-              <img class="asset-icon" src="assets/icons/pictures.png" alt="" aria-hidden="true">
-              <span class="file-name">Hackathons</span><span class="file-summary">From emotional storytelling to gesture-based music.</span>
-              <ul class="project-tags" aria-label="Project topics">
-                <li data-tag="hackathon">Hackathon</li>
-              </ul>
-            </a>
-            <a class="desktop-file project-file" href="#game-jam" data-view-link="game-jam">
-              <img class="asset-icon" src="assets/icons/pictures.png" alt="" aria-hidden="true">
-              <span class="file-name">Game Jams</span><span class="file-summary">Playable stories, interaction design, and Unity prototypes.</span>
-              <ul class="project-tags" aria-label="Project topics">
-                <li data-tag="game-dev">Game Dev</li>
-              </ul>
-            </a>
-          </div>
-
-          <hr>
-
-          <div class="section-heading"><h2>Research &amp; writing</h2><p>Methods, collaborations, and manuscripts.</p></div>
-          <div class="icon-grid tight">
-            <a class="desktop-file project-file" href="#decimal-point" data-view-link="decimal-point">
-              <img class="asset-icon" src="assets/icons/public.png" alt="" aria-hidden="true">
-              <span class="file-name">Decimal Point</span><span class="file-summary">Learning analytics and AI-supported reflection.</span>
-            </a>
-            <a class="desktop-file" href="#publications" data-view-link="publications">
-              <img class="asset-icon" src="assets/icons/public.png" alt="" aria-hidden="true">
-              <span>Publications</span><span class="file-summary">Published work and work in progress.</span>
-            </a>
-            <a class="desktop-file" href="#laboratories" data-view-link="laboratories">
-              <img class="asset-icon" src="assets/icons/public.png" alt="" aria-hidden="true">
-              <span>Research Experiences</span><span class="file-summary">Pitt, CMU, Tsinghua, and Sichuan.</span>
-            </a>
-          </div>
+          <section class="home-research" aria-labelledby="home-research-title">
+            <div class="section-heading"><h2 id="home-research-title">Research &amp; writing</h2><p>Methods, collaborations, and manuscripts.</p></div>
+            <div class="research-link-grid">
+              <a class="research-home-link" href="#decimal-point" data-view-link="decimal-point"><svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg><div><h3>Decimal Point</h3><p>Learning analytics and AI-supported reflection.</p></div></a>
+              <a class="research-home-link" href="#publications" data-view-link="publications"><svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg><div><h3>Publications</h3><p>Published work and manuscripts in progress.</p></div></a>
+              <a class="research-home-link" href="#laboratories" data-view-link="laboratories"><svg class="text-icon folder-mini" aria-hidden="true"><use href="#icon-folder"></use></svg><div><h3>Research Experiences</h3><p>Pitt, CMU, Tsinghua, and Sichuan.</p></div></a>
+            </div>
+          </section>
         </div>
       </section>
 
@@ -899,23 +879,7 @@
     <noscript><p class="noscript-note">JavaScript is needed to open project folders. You can still <a href="assets/documents/Xiaoyue_Helen_Yu_CV.pdf">read my CV</a> or <a href="mailto:xiaoyueyu2025@gmail.com">email me</a>.</p></noscript>
 
     <div class="overlay-layer" data-overlay-layer hidden>
-      <section class="modal-window" data-overlay="about" role="dialog" aria-modal="true" aria-label="About Me" hidden>
-        <div class="modal-header">
-          <button class="modal-close" type="button" data-close-overlay aria-label="Close About Me" title="Close">&times;</button>
-        </div>
-        <div class="modal-body">
-          <img class="about-avatar" src="assets/images/photo_me.jpg" alt="Portrait of Xiaoyue Yu">
-          <p>I&rsquo;m Xiaoyue "Helen" Yu 禹晓月.</p>
-          <p>
-            I&rsquo;m a senior undergraduate student at the University of Pittsburgh, majoring in Information Science.<br>
-            I am also pursuing Industrial Engineering at Sichuan University. Both degrees are expected in May 2027.
-          </p>
-          <p>
-            I care about how people interpret AI recommendations, retain control over decisions, and learn with technology.<span class="cursor" aria-hidden="true">|</span>
-          </p>
-        </div>
-      </section>
-      <section class="modal-window image-viewer" data-overlay="gallery" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+<section class="modal-window image-viewer" data-overlay="gallery" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
         <button class="image-viewer-close" type="button" data-close-overlay title="Close" aria-label="Close image preview">&times;</button>
         <button class="image-viewer-nav image-viewer-prev" type="button" data-gallery-prev title="Previous image" aria-label="Previous image">
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5 8 12l7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>

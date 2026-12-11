@@ -1,11 +1,3 @@
-@font-face {
-  font-family: "Nothing You Could Do";
-  src: url("assets/fonts/nothing-you-could-do-latin-400.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-
 :root {
   --desktop: #fff;
   --sidebar: #f7f9fc;
@@ -56,8 +48,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .page-window.active { display: block; }
 .page-content { width: 100%; max-width: 1260px; padding: 2.25rem clamp(1.5rem, 4vw, 4rem) 3.5rem; margin: 0 auto; }
 .detail-window { padding-top: 2.75rem; }
-.workspace-label { display: flex; align-items: center; gap: .5rem; color: var(--muted); font-size: .875rem; padding-bottom: 1.1rem; border-bottom: 1px solid var(--separator); }
-.workspace-label > span { margin-left: auto; color: var(--muted); font-size: .8125rem; }
 .overview-intro { display: grid; grid-template-columns: minmax(0, 1fr) 128px; gap: 2.5rem; align-items: center; padding: 2.4rem 0 2.8rem; }
 .eyebrow { margin: 0 0 .65rem; color: var(--muted); font-size: .8125rem; font-weight: 600; line-height: 1.5; letter-spacing: .075em; text-transform: uppercase; }
 .overview-intro h1 { margin: 0 0 .8rem; font-size: clamp(1.8rem, 2.6vw, 2.7rem); line-height: 1.2; font-weight: 650; letter-spacing: -.045em; }
@@ -71,7 +61,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .button-link.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
 .button-link.primary:hover { background: #124eaf; }
 .file-type { font-size: .75rem; font-weight: 500; }
-.text-button { border: 0; background: transparent; padding: .6rem .1rem; min-height: 44px; color: var(--muted); font-size: .875rem; text-decoration: underline; text-underline-offset: .25em; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-top: 1.5rem; margin-bottom: 1.35rem; border-top: 1px solid var(--separator); }
 .section-heading h2 { margin: 0; font-size: 1.05rem; font-weight: 650; letter-spacing: -.02em; }
 .section-heading p { margin: 0; font-size: .875rem; color: var(--muted); }
@@ -176,10 +165,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .modal-header { display: flex; justify-content: flex-end; margin-bottom: 1.5rem; }
 .modal-close { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 6px; background: #f2f5f9; font-size: 1.8rem; line-height: 1; }
 .modal-close:hover { background: var(--selection); }
-.modal-body { font-family: "Nothing You Could Do", "Kaiti SC", "KaiTi", cursive; font-size: 1.35rem; line-height: 1.7; }
-.modal-body p { margin: 0 0 1rem; }
-.about-avatar { float: right; width: 120px; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 8px; }
-.cursor { animation: blink 1s steps(1, end) infinite; }
 .overlay-layer.is-gallery-open { background: #101827f0; }
 .image-viewer { position: relative; display: grid; place-items: center; width: min(1500px, 100%); height: calc(100dvh - 3rem); max-height: none; overflow: hidden; padding: 4rem; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
 .image-viewer-img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100dvh - 11rem); object-fit: contain; }
@@ -219,8 +204,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 }
 @media (max-width: 600px) {
   .page-content { padding: 1.25rem 1.25rem 2.5rem; }
-  .workspace-label { font-size: .8125rem; }
-  .workspace-label > span { font-size: .75rem; }
   .overview-intro { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 1.75rem 0 2rem; position: relative; }
   .overview-intro h1 { font-size: 1.95rem; padding-right: 3.25rem; }
   .overview-intro h1 > span { display: block; margin-top: .5rem; font-size: .6em; }
@@ -262,3 +245,74 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 :is(h1, h2)[tabindex="-1"]:focus { outline: none; }
+
+/* Homepage projects: large visual covers with titles and metadata below. */
+.desktop-nav .folder-mini { color: #252525; }
+.overview-intro { padding-top: 1.5rem; padding-bottom: 3rem; }
+.selected-work > .section-heading { margin-bottom: 1.75rem; }
+.work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.75rem 1.75rem; }
+.work-card { display: block; min-width: 0; border-radius: 10px; }
+.project-cover { position: relative; aspect-ratio: 1.48; width: 100%; overflow: hidden; border-radius: 10px; isolation: isolate; transition: box-shadow 200ms ease; }
+.work-card:hover .project-cover { box-shadow: 0 10px 24px #21354e14; }
+.work-card-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .4rem .75rem; margin-top: 1rem; }
+.work-card h3 { margin: 0; font-size: 1.2rem; line-height: 1.4; font-weight: 600; letter-spacing: -.025em; }
+.work-card-heading .project-tags { margin: 0; gap: .35rem; }
+.work-card-heading .project-tags li { background: #fff; color: #566375; border: 1px solid var(--separator); border-radius: 4px; padding: .15rem .45rem; font-size: .75rem; }
+.work-card > p { margin: .4rem 0 0; color: var(--muted); font-size: .9375rem; line-height: 1.6; }
+.cover-wordmark { position: absolute; top: 7%; left: 7%; z-index: 3; font-size: clamp(1rem, 1.5vw, 1.5rem); font-weight: 650; letter-spacing: -.03em; line-height: 1.2; }
+.cover-wordmark > span { display: block; margin-top: .4rem; font-size: .53em; font-weight: 450; letter-spacing: 0; }
+.cover-pantherways { color: #163761; background: #e9f1fd; }
+.planning-visual { position: absolute; inset: 29% 10% 8%; }
+.planning-sheet { position: absolute; width: 58%; padding: 8%; border: 1px solid #d1deee; border-radius: 9px; background: #fff; box-shadow: 0 8px 22px #23446710; font-size: clamp(.5rem, .9vw, .875rem); line-height: 1.3; }
+.plan-sheet { left: 0; top: 0; transform: rotate(-6deg); }
+.brief-sheet { right: 0; top: 12%; transform: rotate(5deg); background: #f9fbff; }
+.sheet-label { display: block; font-size: .75em; color: #526984; margin-bottom: .7em; }
+.sheet-title { display: block; font-size: 1.6em; font-weight: 600; letter-spacing: -.04em; }
+.sheet-lines { display: grid; gap: .5em; margin: 1em 0; }
+.sheet-lines i { display: block; width: 100%; height: 3px; background: #e0e8f4; border-radius: 5px; }
+.sheet-lines i:last-child { width: 70%; }
+.sheet-chip { display: inline-block; color: #315a8d; background: #edf3fc; border-radius: 3px; padding: .35em .5em; font-size: .65em; }
+.cover-caption { position: absolute; right: 5%; top: 7%; color: #506783; font-size: .625rem; }
+.cover-annotator { color: #43325d; background: #f0edf7; }
+.annotation-visual { position: absolute; inset: 27% 11% -22%; }
+.mini-browser { position: absolute; top: 0; width: 55%; border: 1px solid #d6d0df; border-radius: 7px; overflow: hidden; box-shadow: 0 8px 24px #30204014; background: #fff; }
+.mini-browser-bar { display: flex; gap: 3px; height: 14px; align-items: center; padding: 0 6px; background: #faf9fc; border-bottom: 1px solid #e7e3ed; }
+.mini-browser-bar i { width: 3px; height: 3px; border-radius: 50%; background: #b8b0c1; }
+.mini-browser img { display: block; width: 100%; height: auto; }
+.codebook-preview { left: 0; transform: rotate(-5deg); }
+.model-preview { right: 0; top: 12%; transform: rotate(5deg); }
+.cover-heritage { color: #35523e; background: #eef2e9; }
+.heritage-branch { position: absolute; width: 83%; height: 76%; left: 9%; bottom: -5%; }
+.heritage-label { position: absolute; padding: .6rem .85rem; background: #ffffffeb; border: 1px solid #d7e0d0; border-radius: 6px; box-shadow: 0 5px 18px #35523e0b; font-size: clamp(.625rem, 1vw, .9rem); }
+.label-kichwa { left: 9%; top: 50%; transform: rotate(-5deg); }
+.label-quechua { right: 7%; top: 66%; transform: rotate(4deg); }
+.heritage-platform { position: absolute; bottom: 5%; left: 7%; font-size: clamp(.6rem, .8vw, .75rem); color: #48634a; }
+.cover-archive { background: #1f2527; }
+.archive-cover-image { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 250ms ease; }
+.work-card:hover .archive-cover-image { transform: scale(1.025); }
+.archive-cover-label { position: absolute; inset: auto 0 0; padding: 20% 7% 6%; color: #fff; background: linear-gradient(transparent, #111b1ee8); font-size: clamp(1rem, 1.4vw, 1.4rem); font-weight: 600; letter-spacing: -.02em; }
+.archive-cover-label > span { display: block; font-size: .55em; margin-top: .3rem; font-weight: 400; letter-spacing: 0; }
+.home-research { margin-top: 3.5rem; }
+.research-link-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.research-home-link { display: flex; align-items: flex-start; gap: .75rem; padding: 1rem 0; border-radius: 5px; }
+.research-home-link > svg { margin-top: .25rem; color: #252525; }
+.research-home-link h3 { font-size: 1rem; font-weight: 600; line-height: 1.45; margin: 0 0 .45rem; }
+.research-home-link p { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }
+.research-home-link:hover h3 { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 1150px) and (min-width: 901px) {
+  .work-grid { gap: 2rem 1.25rem; }
+  .cover-wordmark { font-size: 1rem; }
+  .planning-sheet { font-size: .625rem; }
+  .research-link-grid { grid-template-columns: 1fr; gap: .25rem; }
+}
+@media (max-width: 600px) {
+  .overview-intro { padding-top: 1.25rem; }
+  .intro-portrait { top: 1.25rem; }
+  .work-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .cover-wordmark { font-size: 1.35rem; }
+  .planning-sheet { font-size: .625rem; padding: 6%; }
+  .heritage-label { font-size: .8125rem; }
+  .work-card h3 { font-size: 1.125rem; }
+  .research-link-grid { grid-template-columns: 1fr; gap: 0; }
+  .home-research { margin-top: 2.5rem; }
+}

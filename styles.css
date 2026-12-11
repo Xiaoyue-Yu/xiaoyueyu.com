@@ -293,7 +293,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .archive-cover-label { position: absolute; inset: auto 0 0; padding: 20% 7% 6%; color: #fff; background: linear-gradient(transparent, #111b1ee8); font-size: clamp(1rem, 1.4vw, 1.4rem); font-weight: 600; letter-spacing: -.02em; }
 .archive-cover-label > span { display: block; font-size: .55em; margin-top: .3rem; font-weight: 400; letter-spacing: 0; }
 .home-research { margin-top: 3.5rem; }
-.research-link-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.research-link-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 .research-home-link { display: flex; align-items: flex-start; gap: .75rem; padding: 1rem 0; border-radius: 5px; }
 .research-home-link > svg { margin-top: .25rem; color: #252525; }
 .research-home-link h3 { font-size: 1rem; font-weight: 600; line-height: 1.45; margin: 0 0 .45rem; }
